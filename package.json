@@ -19,10 +19,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/biocellframework/capacitor-plugin-cell.git"
+    "url": "git+https://github.com/Cell-Woworld/capacitor-plugin-cell.git"
   },
   "bugs": {
-    "url": "https://github.com/biocellframework/capacitor-plugin-cell/issues"
+    "url": "https://github.com/Cell-Woworld/capacitor-plugin-cell/issues"
   },
   "publishConfig": {
     "access": "public"
