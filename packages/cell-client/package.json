@@ -1,0 +1,39 @@
+{
+  "name": "@biocellframework/cell-client",
+  "version": "1.0.2",
+  "description": "Transport Abstraction Layer for Cell Framework clients",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "files": [
+    "dist/"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/biocellframework/capacitor-plugin-cell.git",
+    "directory": "packages/cell-client"
+  },
+  "scripts": {
+    "build": "npm run clean && tsc && rollup -c rollup.config.mjs",
+    "clean": "rimraf ./dist",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=8.0.0",
+    "capacitor-plugin-cell": "*"
+  },
+  "devDependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "capacitor-plugin-cell": "^1.0.5",
+    "rimraf": "^6.0.0",
+    "rollup": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
